@@ -31,7 +31,7 @@ Everything runs in the browser. History is saved to the browser's local storage 
 
 ## Running it
 
-It is a single file with no build step and no dependencies. Open `index.html` in a browser, or serve the folder with any static file server.
+It is a single page (`index.html`) plus its icons and web manifest, with no build step and no dependencies. Open `index.html` in a browser, or serve the folder with any static file server.
 
 The page loads IBM Plex from Google Fonts and falls back to system fonts if that is unavailable.
 

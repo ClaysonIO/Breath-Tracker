@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Tap once per breath to measure breaths per minute and keep a history of past counts.">
 <title>Breath Counter</title>
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0B6E8A">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
 [hidden]{display:none!important}
@@ -36,7 +41,8 @@ body{
 }
 :focus-visible{outline:3px solid var(--accent); outline-offset:3px}
 .app{max-width:440px; margin:0 auto; display:grid; gap:24px}
-h1{font:600 22px/1.2 var(--sans); letter-spacing:-.01em; margin:0}
+h1{font:600 22px/1.2 var(--sans); letter-spacing:-.01em; margin:0; display:flex; align-items:center; gap:10px}
+.logo{width:28px; height:28px; flex:none}
 .lede{margin:4px 0 0; color:var(--muted); font-size:15px}
 
 .readout{background:var(--surface); border:1px solid var(--line); border-radius:20px; padding:20px; display:grid; gap:8px; justify-items:center}
@@ -108,7 +114,7 @@ h2{font:600 17px/1.2 var(--sans); margin:0}
 
 <main class="app" id="app" data-state="idle">
   <header>
-    <h1>Breath Counter</h1>
+    <h1><svg class="logo" viewBox="0 0 512 512" aria-hidden="true"><circle cx="256" cy="256" r="256" fill="var(--accent)"/><path d="M118 256c46-104 92-104 138 0s92 104 138 0" fill="none" stroke="var(--on-accent)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/></svg>Breath Counter</h1>
     <p class="lede">Tap once for every breath. Press Stop when you have enough.</p>
   </header>
 
